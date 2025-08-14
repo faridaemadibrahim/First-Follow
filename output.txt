@@ -1,0 +1,6 @@
+first(A) = { a k ε }
+first(B) = { b d }
+first(S) = { a b d k }
+follow(A) = { b d }
+follow(B) = { $ }
+follow(S) = { $ }
